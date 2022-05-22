@@ -1,44 +1,34 @@
 ### [Eclipse IDE](http://www.eclipse.org/)
-#### Importing a downloaded archived release
-Once you have downloaded a release (see <img src="instruction at beginning of AIMA3e Workspace Setup|AIMA3e Workspace Setup">) you can import the AIMA3e-Java projects into your workspace as follows:
-* Select the menu item `File->Import...`<br> 
-* In the Import `Select` dialog, 
-  select `General->Existing Projects into Workspace`:<br>
+#### Importando um repositório clonado
+Uma vez que o clone foi feito, você pode importar o `ScheduleCSP` para seu workspace do Eclipse:
+* Selecione no menu superior `File->Import...`<br> 
+* Na janela `Import` selecione `General->Existing Projects into Workspace`:<br>
   <img src="images/eclipse_import_archive_existing.png"> <br>
-* Hit the `Next >` button.
-* In the `Import Projects` dialog select the `Select archive file:` radio button and `Browse...` to the .zip
-  release file you previously downloaded from the project's website :<br> 
-  <img src="images/eclipse_import_archive_projects.png"> <br> 
-  The three projects, `aima-core`, `aima-gui`, and `aimax-osm` should be listed and be automatically selected (
-  you can deselect `aima-all` as it is not required).
-* Hit the `Finish` button. You should now be able to work with the AIMA3e projects in Eclipse.
+* Clique em `Next >`.
+* Na janela `Import Projects`, em `Select root directory:`, clique em `Browse...` para encontrar o repositório baixado.<br>
+<img src="images/eclipse_root_directory.png"> <br>
+* Clique em `Finish`. 
 
-### Using the GitHub repository directly
-_Note:_ You will require a GitHub account for these steps to work correctly.
-* Select the menu item `File->Import...`
-* In the Import `Select` dialog, 
+### Usando diretamente o Github
+_Note:_ Você precisa de uma conta do Github para essa seção funcionar corretamente
+* Selecione o item `File->Import...`
+* Na janela `Select`, 
   select `Git->Projects from Git`:<br>
-  <img src="images/eigp_1_select_projects_from_git.png"> <br>
-* Hit the `Next >` button.
-* In the `Select Repository Source` dialog select `Clone URI`:<br>
-  <img src="images/eigp_2_select_respository_source.png"> <br>
-* Hit the `Next >` button.
-* In the `Source Git Repository` dialog enter the URI `https://github.com/aimacode/aima-java.git` 
-  for the project and your own GitHub `User:` name and `Password:`:<br>
-  <img src="images/eigp_3_source_git_repository.png"> <br>
-* Hit the `Next >` button.
-* In the `Branch Selection` dialog only select the `AIMA3e` branch:<br>
-  <img src="images/eigp_4_branch_selection.png"> <br>
-* Hit the `Next >` button.
-* In the `Local Destination` dialog enter the `Directory:` where you would like your local copy 
-  of the AIMA-Java Git repository to be placed:<br>
-  <img src="images/eigp_5_local_destination.png"> <br>
-* Hit the `Next >` button.
-* In the `Select a wizard to use for importing projects` select the `Import existing projects` dialog (_Note:_ this dialog may take a while to enable as it will be downloading a copy of the repository to your local drive):<br>
-  <img src="images/eigp_6_select_a_wizard.png">
-* Hit the `Next >` button.
-* In the `Import Projects` dialog:<br>
-  <img src="images/eigp_7_import_projects.png"> <br>
-  The three projects, `aima-core`, `aima-gui`, and `aimax-osm` should be listed and be automatically 
-  selected (you can deselect `aima-all` as it is not required).
-* Hit the `Finish` button. You should now be able to work with the AIMA3e projects in Eclipse.
+  <img src="images/eclipse_select_projects_from_git.png"> <br>
+* Clique em `Next >`.
+* Na seção  `Select Repository Source`, escolha `Clone URI`:<br>
+  <img src="images/eclipse_select_repository_source.png"> <br>
+* Clique em `Next >`.
+* Em `Source Git Repository`, digite a URI `https://github.com/juanbomfim22/AIproject` 
+  para o projeto e suas credenciais do Github `User:` e `Password:`:<br>
+  <img src="images/eclipse_source_git_repository.png"> <br>
+* Clique em `Next >`.
+* Na seção `Branch Selection` dialog, escolha a branch `master` <br>
+* Clique em `Next >`.
+* Na seção `Local Destination`, escolha em `Directory:` onde a cópia do projeto será colocada:<br>
+  <img src="images/eclipse_local_destination.png"> <br>
+* Clique em `Next >`.
+* Em `Select a wizard to use for importing projects` escolha a opção `Import existing projects`:  (_Nota_: essa etapa pode demorar um pouco, por estar fazendo o download dos arquivos):<br>
+  <img src="images/eclipse_select_a_wizard.png"> 
+* Clique em `Next >`.
+* Clique em `Finish` button. Agora você deve ser capaz de trabalhar com o projeto no Eclipse. 
